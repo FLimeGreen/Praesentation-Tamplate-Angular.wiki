@@ -56,3 +56,5 @@ Any element with the attribute `heading` placed inside the tags is shown as the 
  
 - The image uses `position: fixed`, so it stays in place relative to the screen, in the slide overview thumbnails as well.
 - Only one `app-slide-image` per slide is intended. Multiple images need explicit `x`, `y`, `width` and `height` to avoid overlapping.
+
+---
