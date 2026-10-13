@@ -9,8 +9,8 @@ None. The content between the tags is the text. HTML inside is allowed.
 ## Example
  
 ```html
-<app-bulletpoint>Gathering fight data</app-bulletpoint>
-<app-bulletpoint>Updating attack moves to <code>IK</code></app-bulletpoint>
+<app-bulletpoint>Wild Point 1</app-bulletpoint>
+<app-bulletpoint>Point to <code>no where</code></app-bulletpoint>
 ```
  
 ## Notes
